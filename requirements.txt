@@ -1,0 +1,16 @@
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+pdfplumber>=0.10.0
+anthropic[bedrock]>=0.30.0
+boto3>=1.34.0
+pydantic>=2.0.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+apscheduler>=3.10.0
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+# Phase 4 additions (uncomment when needed):
+# easyocr>=1.7.0
+# pdf2image>=1.17.0
+# playwright>=1.44.0
